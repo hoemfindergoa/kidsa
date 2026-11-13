@@ -178,7 +178,7 @@ const Navbar = () => {
 
               {/* Phone Number CTA */}
               <a
-                href="tel:8929296266"
+                href="tel:8929296266q"
                 className="flex items-center gap-2 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-full bg-emerald-50 hover:bg-emerald-100/80 text-emerald-800 border border-emerald-200/80 transition-all duration-300 shadow-sm hover:shadow hover:-translate-y-0.5 group shrink-0"
                 title="Call 8929296266"
               >
