@@ -187,7 +187,7 @@ const Footer = () => {
                   <Phone className="w-5 h-5" />
                 </div>
                 <a href="tel:9999996266" className="font-bold text-purple-100 group-hover:text-white transition-colors">
-                  9999996266
+                  999 999 6266
                 </a>
               </li>
             </ul>

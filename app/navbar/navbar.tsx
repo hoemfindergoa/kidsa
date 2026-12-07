@@ -178,9 +178,9 @@ const Navbar = () => {
 
               {/* Phone Number CTA */}
               <a
-                href="tel:8929296266q"
+                href="tel:9999996266"
                 className="flex items-center gap-2 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-full bg-emerald-50 hover:bg-emerald-100/80 text-emerald-800 border border-emerald-200/80 transition-all duration-300 shadow-sm hover:shadow hover:-translate-y-0.5 group shrink-0"
-                title="Call 8929296266"
+                title="Call 999 999 6266"
               >
                 <div className="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:rotate-12 transition-transform">
                   <Phone className="w-3.5 h-3.5 fill-current" />
@@ -190,7 +190,7 @@ const Navbar = () => {
                     Call Us
                   </span>
                   <span className={`text-xs sm:text-sm font-extrabold text-slate-800 group-hover:text-emerald-700 tracking-tight transition-colors ${bodyFont.className}`}>
-                    8929296266
+                    999 999 6266
                   </span>
                 </div>
               </a>
